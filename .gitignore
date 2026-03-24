@@ -10,7 +10,6 @@ wheels/
 .venv/
 
 # Dados sensíveis
-data/
 reports/
 
 # Checkpoints
